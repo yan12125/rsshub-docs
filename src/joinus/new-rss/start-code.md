@@ -468,6 +468,8 @@ export const route: Route = {
 };
 ```
 
+The description of each RSS item may also include auxiliary contents besides the main contents. For example, links to related articles for the current article can be included to provide complete reading experiences similar to web pages.
+
 ## Using puppeteer
 
 A small portion of websites use extremely strict anti-crawling strategies or complex encryption algorithms to prevent data acquisition. In this case, you may need to use Puppeteer to simulate browser behavior in order to obtain data.
